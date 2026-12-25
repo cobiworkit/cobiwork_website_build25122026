@@ -1,0 +1,124 @@
+{
+  "faq": [
+    {
+      "q": "Cobi Work cung cấp những gói không gian làm việc nào?",
+      "a": "Cobi Work cung cấp: Hot desk — chỗ ngồi linh hoạt trong khu coworking; Dedicated desk — bàn cố định giữ riêng cho bạn; Văn phòng riêng trọn gói cho đội nhóm; Phòng họp & hội trường sự kiện; và Vé ngày từ 99.000đ."
+    },
+    {
+      "q": "Tôi có thể thuê theo tháng không?",
+      "a": "Có. Cobi Work cung cấp các gói thuê tháng linh hoạt, phù hợp cho cả nhu cầu ngắn hạn và dài hạn."
+    },
+    {
+      "q": "Chi phí thuê tại Cobi Work là bao nhiêu?",
+      "a": "Vé ngày từ 99.000đ, hot desk / dedicated desk từ $105/tháng, phòng họp từ $17 và văn phòng riêng báo giá theo quy mô đội ngũ. Giá chưa gồm VAT."
+    },
+    {
+      "q": "Cobi Work có những tiện ích gì?",
+      "a": "Phòng họp đầy đủ trang thiết bị, tủ đồ cá nhân, bãi đậu xe, lễ tân chuyên nghiệp, nhận thư từ, WiFi tốc độ cao, cà phê & trà miễn phí, hỗ trợ IT và truy cập 24/7 cho thành viên."
+    },
+    {
+      "q": "Cobi Work nằm ở đâu?",
+      "a": "Tại Cobi Tower I-II, Khu đô thị Phú Mỹ Hưng (Phường Tân Mỹ, TP.HCM), 5 phút đi bộ đến SECC và Crescent Mall."
+    },
+    {
+      "q": "Tôi có thể đến tham quan trước khi thuê không?",
+      "a": "Có. Đặt lịch tham quan trên website, đội ngũ Cobi Work sẽ liên hệ xác nhận và tư vấn giải pháp phù hợp."
+    }
+  ],
+  "events": [
+    {
+      "date": "02/2026",
+      "title": "7-ELEVEN Spring Gathering 2026",
+      "image": "/assets/img/opt/event-1-960.jpg"
+    },
+    {
+      "date": "2025",
+      "title": "Hội thảo Essilor × ASUS",
+      "image": "/assets/img/opt/event-2-960.jpg"
+    },
+    {
+      "date": "2025",
+      "title": "Hội thảo du học Seoul High School 2025",
+      "image": "/assets/img/opt/event-3-960.jpg"
+    },
+    {
+      "date": "03/2026",
+      "title": "Hội thảo giới thiệu sản phẩm InBody",
+      "image": "/assets/img/opt/event-4-960.jpg"
+    },
+    {
+      "date": "02/2026",
+      "title": "Hội thảo Kyouwa",
+      "image": "/assets/img/opt/event-5-960.jpg"
+    },
+    {
+      "date": "01/2026",
+      "title": "Đoàn tham quan Đại học Dong A",
+      "image": "/assets/img/opt/event-6-960.jpg"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Mr. Mark Dickens",
+      "role": "CEO, Saigon Young Professionals",
+      "quote": "Hành trình của tôi với Cobi bắt đầu qua một sự kiện hội thảo, nơi sự chuyên nghiệp và hỗ trợ của đội ngũ đã tạo ấn tượng mạnh mẽ. Sau sự kiện, tôi quyết định trở thành thành viên — và từ đó đã kết nối với những người cùng chí hướng, thậm chí hình thành các đối tác mới."
+    },
+    {
+      "name": "Ms. Tống Bảo Ngọc",
+      "role": "Tổng quản lý, Zwilling",
+      "quote": "Sau hơn một năm tại Cobi 2, nơi đây tiếp tục vượt xa mong đợi. Không gian sạch sẽ, an toàn và được thiết kế chu đáo, với bàn điều chỉnh độ cao giúp tăng năng suất hàng ngày. Đội ngũ Cobi Work thực sự tạo nên sự khác biệt."
+    }
+  ],
+  "location": {
+    "intro": "Tọa lạc giữa Khu đô thị Phú Mỹ Hưng, Cobi Tower I-II kết nối thuận tiện với SECC, Crescent Mall và các tiện ích quốc tế của Quận 7 — một địa chỉ làm việc chuyên nghiệp giữa không gian sống xanh và hiện đại.",
+    "hours": "Thứ Hai – Thứ Sáu: 8:30 – 17:30 · Thành viên truy cập 24/7"
+  },
+  "longhau": {
+    "name": "Cobi Work Long Hậu",
+    "intro": "Chi nhánh Cobi Work tại Long Hậu mang tiêu chuẩn không gian làm việc của Cobi Work đến gần hơn với các doanh nghiệp đang hoạt động tại khu vực Long Hậu và phía Nam TP. Hồ Chí Minh — chuyên nghiệp, trọn gói và linh hoạt.",
+    "address": "Long Hậu – địa chỉ chi tiết đang cập nhật",
+    "hours": "Đang cập nhật",
+    "updating": "Hình ảnh và thông tin chi tiết của chi nhánh đang được cập nhật. Liên hệ Cobi Work để được tư vấn trực tiếp.",
+    "published": false
+  },
+  "stats": [
+    {
+      "v": "24/7",
+      "l": "Truy cập cho thành viên"
+    },
+    {
+      "v": "99K",
+      "l": "Vé ngày trải nghiệm"
+    },
+    {
+      "v": "7.300 m²",
+      "l": "Tổng diện tích không gian"
+    },
+    {
+      "v": "150+",
+      "l": "Đối tác đang thuê văn phòng tại Cobi Work"
+    }
+  ],
+  "values": {
+    "title": "Cộng đồng Cobi Work",
+    "sub": "Hơn cả một chỗ ngồi — những con số và hoạt động thật tại Cobi.",
+    "items": [
+      {
+        "t": "150+ doanh nghiệp đồng hành",
+        "d": "Startup, doanh nghiệp vừa và nhỏ và văn phòng đại diện quốc tế đang thuê văn phòng tại Cobi Work — mỗi ngày là một cơ hội kết nối."
+      },
+      {
+        "t": "Sự kiện doanh nghiệp tại chỗ",
+        "d": "Hội trường Cobi Work đã đón các sự kiện của 7-Eleven, Essilor × ASUS, InBody, Kyouwa và các đoàn tham quan đại học quốc tế."
+      },
+      {
+        "t": "Quyền lợi thành viên",
+        "d": "Truy cập 24/7, cà phê & trà miễn phí, lounge, lễ tân nhận thư từ và phòng họp đầy đủ thiết bị — đã gồm trong giá."
+      },
+      {
+        "t": "7.300 m² không gian",
+        "d": "Văn phòng riêng, coworking, phòng họp và hội trường sự kiện — đủ chỗ cho doanh nghiệp của bạn phát triển."
+      }
+    ]
+  }
+}

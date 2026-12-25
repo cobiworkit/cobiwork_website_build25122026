@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.claude/
+
+# bí mật và chứng từ, không đưa lên Git
+.env
+.env.*
+/*.pdf
+
+# tài liệu nội bộ: chỉ giữ trên máy (kho GitHub đang public)
+/docs/
+/AUDIT_REPORT.md

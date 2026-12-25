@@ -1,0 +1,193 @@
+# =====================================================================
+#  COBI WORK — CẤU HÌNH TRANG QUẢN TRỊ (Sveltia CMS)
+#  Hướng dẫn cài đặt đầy đủ: docs/ADMIN-CMS.md
+#  Admin sửa nội dung -> CMS lưu thẳng vào kho GitHub -> Cloudflare Pages tự build lại web (~1–2 phút).
+# =====================================================================
+
+backend:
+  name: github
+  repo: YOUR-GITHUB-ACCOUNT/cobiwork-website   # TODO: tên kho GitHub chứa mã nguồn web
+  branch: main
+  base_url: https://sveltia-cms-auth.YOUR-SUBDOMAIN.workers.dev   # TODO: địa chỉ Worker đăng nhập (xem docs/ADMIN-CMS.md, bước 3)
+
+site_url: https://cobiwork.vn
+display_url: https://cobiwork.vn
+logo_url: /assets/img/opt/icon-512.png
+
+# Ảnh tải lên: tự chuyển sang WebP, tối đa 1600px để web nhẹ
+media_folder: assets/img/uploads
+public_folder: /assets/img/uploads
+media_libraries:
+  default:
+    config:
+      max_file_size: 8000000
+      transformations:
+        raster_image:
+          format: webp
+          quality: 82
+          width: 1600
+          height: 1600
+
+# Bài viết có 4 bản ngôn ngữ, lưu ở content/blog/<vi|en|ko|zh>/<slug>.md
+i18n:
+  structure: multiple_folders
+  locales: [vi, en, ko, zh]
+  default_locale: vi
+
+collections:
+  # ------------------------------------------------------------------ BÀI VIẾT
+  - name: blog
+    label: Tin tức / Blog
+    label_singular: Bài viết
+    description: Bài viết hiển thị ở mục Tin tức (/tin-tuc/). Ngôn ngữ nào để trống thì bài không xuất hiện ở ngôn ngữ đó.
+    folder: content/blog
+    create: true
+    i18n: true
+    slug: '{{slug}}'
+    summary: '{{title}} · {{date}}'
+    sortable_fields: [date, title]
+    fields:
+      - { label: Tiêu đề, name: title, widget: string, i18n: true }
+      - { label: Ngày đăng, name: date, widget: datetime, i18n: duplicate, format: 'YYYY-MM-DD', date_format: 'DD/MM/YYYY', time_format: false }
+      - { label: Ảnh bìa, name: cover, widget: image, i18n: duplicate, required: false, hint: 'Ảnh ngang, tối thiểu 1200px chiều rộng' }
+      - { label: Mô tả ngắn (hiện trên Google và thẻ bài viết), name: excerpt, widget: text, i18n: true, hint: 'Khoảng 120–160 ký tự' }
+      - label: Chuyên mục
+        name: category
+        widget: select
+        i18n: duplicate
+        options:
+          - { label: Không gian làm việc, value: workspace }
+          - { label: Nghiên cứu, value: research }
+          - { label: Phát triển nghề nghiệp, value: career }
+          - { label: Cộng đồng, value: community }
+          - { label: Hoạt động Cobi, value: activities }
+          - { label: Giới thiệu không gian, value: spaces }
+      - { label: Thẻ, name: tags, widget: list, i18n: true, required: false }
+      - { label: Bản nháp (chưa đăng lên web), name: draft, widget: boolean, default: false, i18n: duplicate }
+      - { label: Nội dung, name: body, widget: markdown, i18n: true }
+
+  # ------------------------------------------------------------------ CÀI ĐẶT CHUNG
+  - name: settings
+    label: Cài đặt chung
+    files:
+      - name: site
+        label: Liên hệ, giá & quảng cáo
+        file: content/settings.json
+        fields:
+          - label: Liên hệ
+            name: contact
+            widget: object
+            fields:
+              - { label: 'Số điện thoại (dạng +84…, không dấu cách)', name: phone, widget: string }
+              - { label: Số điện thoại hiển thị, name: phoneDisplay, widget: string }
+              - { label: Link Zalo, name: zalo, widget: string }
+              - { label: Link WhatsApp, name: whatsapp, widget: string }
+              - { label: Email nhận khách, name: email, widget: string }
+          - label: Giá hiển thị trên web
+            name: pricing
+            widget: object
+            fields:
+              - { label: 'Hot desk – từ (USD/tháng)', name: hotDeskUsdMonth, widget: number, value_type: int, required: false }
+              - { label: 'Phòng họp – từ (USD)', name: meetingRoomUsdFrom, widget: number, value_type: int, required: false }
+              - { label: 'Vé ngày (VND)', name: dayPassVnd, widget: number, value_type: int, required: false }
+          - label: Mạng xã hội
+            name: social
+            widget: object
+            fields:
+              - { label: Facebook, name: facebook, widget: string, required: false }
+              - { label: Instagram, name: instagram, widget: string, required: false }
+              - { label: LinkedIn, name: linkedin, widget: string, required: false }
+          - label: Mã quảng cáo & đo lường
+            name: tracking
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Google Tag Manager (GTM-XXXX), name: gtmId, widget: string, required: false }
+              - { label: 'GA4 (G-XXXX) – chỉ điền nếu không dùng GTM', name: ga4Id, widget: string, required: false }
+              - { label: Meta Pixel ID, name: metaPixelId, widget: string, required: false }
+              - { label: TikTok Pixel ID, name: tiktokPixelId, widget: string, required: false }
+              - { label: Mã xác minh Google Search Console, name: googleSiteVerification, widget: string, required: false }
+          - label: Chế độ cookie
+            name: consentMode
+            widget: select
+            options:
+              - { label: 'Chỉ đo lường sau khi khách đồng ý (khuyến nghị)', value: opt-in }
+              - { label: 'Đo lường ngay, banner chỉ thông báo', value: notice }
+          - { label: Link nhận form (Google Apps Script), name: formEndpoint, widget: string, required: false }
+
+  # ------------------------------------------------------------------ NỘI DUNG THEO NGÔN NGỮ
+  - name: content
+    label: Nội dung trang (theo ngôn ngữ)
+    description: FAQ, sự kiện, đánh giá khách hàng và thông tin chi nhánh. Mỗi ngôn ngữ sửa riêng.
+    files:
+      - name: vi
+        label: Tiếng Việt
+        file: content/data/vi.json
+        fields: &langfields
+          - label: Chỉ số nổi bật (trang chủ)
+            name: stats
+            widget: list
+            summary: '{{fields.v}} · {{fields.l}}'
+            hint: 'Nên giữ đúng 4 chỉ số'
+            fields:
+              - { label: Con số, name: v, widget: string, hint: 'VD: 7.300 m² hoặc 150+' }
+              - { label: Mô tả, name: l, widget: string }
+          - label: Cộng đồng Cobi Work (trang chủ & trang Cộng đồng)
+            name: values
+            widget: object
+            fields:
+              - { label: Tiêu đề, name: title, widget: string }
+              - { label: Mô tả, name: sub, widget: string, required: false }
+              - label: 4 điểm nổi bật
+                name: items
+                widget: list
+                summary: '{{fields.t}}'
+                fields:
+                  - { label: Tiêu đề, name: t, widget: string }
+                  - { label: Nội dung, name: d, widget: text }
+          - label: Câu hỏi thường gặp
+            name: faq
+            widget: list
+            summary: '{{fields.q}}'
+            fields:
+              - { label: Câu hỏi, name: q, widget: string }
+              - { label: Trả lời, name: a, widget: text }
+          - label: Sự kiện đã tổ chức
+            name: events
+            widget: list
+            summary: '{{fields.date}} · {{fields.title}}'
+            fields:
+              - { label: Thời gian, name: date, widget: string, hint: 'VD: 02/2026' }
+              - { label: Tên sự kiện, name: title, widget: string }
+              - { label: Ảnh, name: image, widget: image }
+          - label: Đánh giá khách hàng
+            name: testimonials
+            widget: list
+            summary: '{{fields.name}}'
+            fields:
+              - { label: Tên, name: name, widget: string }
+              - { label: Chức vụ, công ty, name: role, widget: string }
+              - { label: Nội dung đánh giá, name: quote, widget: text }
+          - label: Chi nhánh Cobi Tower
+            name: location
+            widget: object
+            fields:
+              - { label: Giới thiệu, name: intro, widget: text }
+              - { label: Giờ hoạt động, name: hours, widget: string }
+              - { label: 'Tour 360° (link nhúng Kuula/Matterport/Google Street View, hoặc ảnh panorama 360)', name: tour360, widget: string, required: false }
+          - label: Chi nhánh Long Hậu
+            name: longhau
+            widget: object
+            fields:
+              - { label: Tên chi nhánh, name: name, widget: string }
+              - { label: Giới thiệu, name: intro, widget: text }
+              - { label: Địa chỉ, name: address, widget: string }
+              - { label: Giờ hoạt động, name: hours, widget: string }
+              - { label: 'Dòng thông báo (để trống khi đã đủ thông tin)', name: updating, widget: text, required: false }
+              - { label: 'Công khai chi nhánh (cho Google tìm thấy)', name: published, widget: boolean, default: false }
+              - { label: 'Ảnh chi nhánh (ảnh đầu tiên làm ảnh bìa, nên có từ 3 ảnh)', name: gallery, widget: image, multiple: true, required: false }
+              - { label: 'Link nhúng Google Maps (Chia sẻ → Nhúng bản đồ → copy phần src)', name: mapEmbed, widget: string, required: false }
+              - { label: 'Tour 360° (link nhúng hoặc ảnh panorama 360)', name: tour360, widget: string, required: false }
+      - { name: en, label: English, file: content/data/en.json, fields: *langfields }
+      - { name: ko, label: 한국어, file: content/data/ko.json, fields: *langfields }
+      - { name: zh, label: 中文, file: content/data/zh.json, fields: *langfields }

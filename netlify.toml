@@ -1,0 +1,10 @@
+# Cấu hình Netlify cho website Cobi Work (bản tĩnh thay cho cobiwork.vn cũ).
+# Biến cần đặt trên Netlify: FORM_ENDPOINT (bắt buộc), GTM_ID (chỉ ở site thật), CONSENT_MODE (tùy chọn).
+# Header bảo mật và cache do src/build.mjs ghi vào dist/_headers.
+# Khi trang quản trị đã chạy trên máy chủ công khai: thêm "node scripts/pull-cms.mjs && " vào đầu lệnh build và đặt CMS_URL.
+[build]
+  command = "node src/build.mjs && node scripts/check.mjs"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"

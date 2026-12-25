@@ -1,0 +1,29 @@
+{
+  "contact": {
+    "phone": "+84369888282",
+    "phoneDisplay": "+84 369 888 282",
+    "zalo": "https://zalo.me/84369888282",
+    "whatsapp": "https://wa.me/84369888282",
+    "email": "leasing@cobiwork.vn",
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=COBI+TOWER+2&query_place_id=0x317525f46b232607:0x784e860aec9c7081"
+  },
+  "pricing": {
+    "hotDeskUsdMonth": 105,
+    "meetingRoomUsdFrom": 17,
+    "dayPassVnd": 99000
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/cobiwork.vn",
+    "instagram": "https://www.instagram.com/cobiwork.vn",
+    "linkedin": "https://www.linkedin.com/company/cobiwork"
+  },
+  "tracking": {
+    "gtmId": "",
+    "ga4Id": "",
+    "metaPixelId": "",
+    "tiktokPixelId": "",
+    "googleSiteVerification": ""
+  },
+  "consentMode": "opt-in",
+  "formEndpoint": "http://localhost:3010/api/leads/submit"
+}

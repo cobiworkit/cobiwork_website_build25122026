@@ -1,0 +1,22 @@
+{
+  "name": "cobiwork-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website đa ngôn ngữ (VI/EN/KO/ZH) cho Cobi Work – coworking Phú Mỹ Hưng",
+  "type": "module",
+  "scripts": {
+    "images": "python scripts/optimize-images.py",
+    "build": "node src/build.mjs",
+    "dev": "node src/build.mjs && node scripts/serve.mjs",
+    "serve": "node scripts/serve.mjs",
+    "pull-cms": "node scripts/pull-cms.mjs",
+    "build:cms": "node scripts/pull-cms.mjs && node src/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "js-yaml": "^4.3.2",
+    "marked": "^14.1.4"
+  }
+}

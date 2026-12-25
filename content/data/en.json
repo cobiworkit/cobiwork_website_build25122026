@@ -1,0 +1,124 @@
+{
+  "faq": [
+    {
+      "q": "Which workspace plans does Cobi Work offer?",
+      "a": "Cobi Work offers: Hot desks — flexible seating in the coworking area; Dedicated desks — a fixed desk reserved for you; fully serviced Private offices for teams; Meeting rooms & event halls; and Day passes from 99,000 VND."
+    },
+    {
+      "q": "Can I rent monthly?",
+      "a": "Yes. Cobi Work offers flexible monthly plans for both short- and long-term needs."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "Day passes from 99,000 VND, hot desks / dedicated desks from $105 per month, meeting rooms from $17, and private offices quoted by team size. Prices exclude VAT."
+    },
+    {
+      "q": "What amenities are included?",
+      "a": "Fully equipped meeting rooms, personal lockers, parking, professional reception, mail handling, high-speed WiFi, free coffee and tea, IT support and 24/7 member access."
+    },
+    {
+      "q": "Where is Cobi Work located?",
+      "a": "At Cobi Tower I-II in Phu My Hung (Tan My Ward, Ho Chi Minh City), a 5-minute walk from SECC and Crescent Mall."
+    },
+    {
+      "q": "Can I visit before signing up?",
+      "a": "Yes. Book a tour on our website and the Cobi Work team will confirm and recommend the right solution."
+    }
+  ],
+  "events": [
+    {
+      "date": "Feb 2026",
+      "title": "7-ELEVEN Spring Gathering 2026",
+      "image": "/assets/img/opt/event-1-960.jpg"
+    },
+    {
+      "date": "2025",
+      "title": "Essilor × ASUS Seminar",
+      "image": "/assets/img/opt/event-2-960.jpg"
+    },
+    {
+      "date": "2025",
+      "title": "2025 Seoul High School Study Abroad Seminar",
+      "image": "/assets/img/opt/event-3-960.jpg"
+    },
+    {
+      "date": "Mar 2026",
+      "title": "InBody Product Introduction Seminar",
+      "image": "/assets/img/opt/event-4-960.jpg"
+    },
+    {
+      "date": "Feb 2026",
+      "title": "Kyouwa Seminar",
+      "image": "/assets/img/opt/event-5-960.jpg"
+    },
+    {
+      "date": "Jan 2026",
+      "title": "Dong A University Study Tour",
+      "image": "/assets/img/opt/event-6-960.jpg"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Mr. Mark Dickens",
+      "role": "CEO, Saigon Young Professionals",
+      "quote": "My journey with Cobi started through a workshop event, where the team’s professionalism and support made a strong first impression. Afterwards I decided to become a member — and since then I’ve connected with like-minded people and even formed new partnerships."
+    },
+    {
+      "name": "Ms. Tống Bảo Ngọc",
+      "role": "General Manager, Zwilling",
+      "quote": "After more than a year at Cobi 2, it continues to exceed expectations. The workspace is clean, secure and thoughtfully designed, with adjustable desks that boost daily productivity. The Cobi Work team truly makes a difference."
+    }
+  ],
+  "location": {
+    "intro": "Set in the heart of Phu My Hung, Cobi Tower I-II connects easily to SECC, Crescent Mall and the international amenities of District 7 — a professional address surrounded by green, modern living.",
+    "hours": "Mon – Fri: 8:30 – 17:30 · 24/7 member access"
+  },
+  "longhau": {
+    "name": "Cobi Work Long Hau",
+    "intro": "Cobi Work Long Hau brings the Cobi Work standard of workspace closer to businesses operating in the Long Hau area and southern Ho Chi Minh City — professional, all-inclusive and flexible.",
+    "address": "Long Hau – full address coming soon",
+    "hours": "Coming soon",
+    "updating": "Photos and full details for this location are being updated. Contact Cobi Work for direct advice.",
+    "published": false
+  },
+  "stats": [
+    {
+      "v": "24/7",
+      "l": "Member access"
+    },
+    {
+      "v": "99K",
+      "l": "Day pass (VND)"
+    },
+    {
+      "v": "7,300 m²",
+      "l": "Total workspace area"
+    },
+    {
+      "v": "150+",
+      "l": "Companies renting offices at Cobi Work"
+    }
+  ],
+  "values": {
+    "title": "The Cobi Work community",
+    "sub": "More than a desk — real numbers and real activity at Cobi.",
+    "items": [
+      {
+        "t": "150+ partner companies",
+        "d": "Startups, SMEs and international representative offices rent offices at Cobi Work — every day is a chance to connect."
+      },
+      {
+        "t": "Business events on site",
+        "d": "Our event hall has hosted 7-Eleven, Essilor × ASUS, InBody, Kyouwa and international university study tours."
+      },
+      {
+        "t": "Member benefits",
+        "d": "24/7 access, free coffee & tea, lounge, reception with mail handling and fully equipped meeting rooms — all included."
+      },
+      {
+        "t": "7,300 m² of workspace",
+        "d": "Private offices, coworking, meeting rooms and event space — room for your business to grow."
+      }
+    ]
+  }
+}
